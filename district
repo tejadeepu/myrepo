@@ -11,4 +11,12 @@ while guess != secret:
         print("Too high!")
 
 print("You got it!")
+==============================================================
+
+def is_palindrome(word):
+    clean_word = word.lower().replace(" ", "")
+    return clean_word == clean_word[::-1]
+
+print(is_palindrome("Racecar"))  # True
+print(is_palindrome("Python"))   # False
 
